@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cndlvu7idhhij"]
+
+[ext_resource type="Script" uid="uid://dlxre3mecllrl" path="res://card_manger.gd" id="1_uu6xs"]
+[ext_resource type="PackedScene" uid="uid://dhy2p1cw3s16d" path="res://card.tscn" id="2_r0du0"]
+[ext_resource type="Script" uid="uid://bj5osp1t4rcjj" path="res://card.gd" id="3_r0du0"]
+[ext_resource type="Script" uid="uid://ql1n7f5kipi5" path="res://card_slot.gd" id="4_cm0pq"]
+
+[node name="Main" type="Node2D" unique_id=1260246112]
+
+[node name="CardManger" type="Node2D" parent="." unique_id=1940147008]
+script = ExtResource("1_uu6xs")
+
+[node name="Card" parent="CardManger" unique_id=442510857 instance=ExtResource("2_r0du0")]
+position = Vector2(357, 242)
+script = ExtResource("3_r0du0")
+
+[node name="Card2" parent="CardManger" unique_id=878455734 instance=ExtResource("2_r0du0")]
+position = Vector2(859, 232)
+
+[node name="CardSlots" type="Node2D" parent="." unique_id=791957058]
+
+[node name="CardSlot" type="Node2D" parent="." unique_id=748361493]
+script = ExtResource("4_cm0pq")
+
+[node name="CardSlotImage" type="Sprite2D" parent="CardSlot" unique_id=632824313]
+
+[node name="Area2D" type="Area2D" parent="CardSlot" unique_id=1788227025]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CardSlot/Area2D" unique_id=234664875]
